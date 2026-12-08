@@ -1,0 +1,90 @@
+{
+  "required_roles": [
+    "regulatory",
+    "prepress"
+  ],
+  "revisions": [
+    {
+      "sku": "TEA-100",
+      "market": "DE",
+      "line": "DIGITAL-02",
+      "revision": 1,
+      "sha256": "42570f5455c88745db12d375a7436a2ac60899f1041f00ce3d921ce58fa13e09"
+    },
+    {
+      "sku": "TEA-100",
+      "market": "DE",
+      "line": "DIGITAL-02",
+      "revision": 2,
+      "sha256": "20540f9a62bfe724602f0b916bc84c0a7706be98a634b0bb090753457c3501f4"
+    }
+  ],
+  "decisions": [
+    {
+      "sku": "TEA-100",
+      "market": "DE",
+      "line": "DIGITAL-02",
+      "revision": 1,
+      "sha256": "42570f5455c88745db12d375a7436a2ac60899f1041f00ce3d921ce58fa13e09",
+      "role": "regulatory",
+      "actor": "mock-reg",
+      "status": "approved"
+    },
+    {
+      "sku": "TEA-100",
+      "market": "DE",
+      "line": "DIGITAL-02",
+      "revision": 1,
+      "sha256": "42570f5455c88745db12d375a7436a2ac60899f1041f00ce3d921ce58fa13e09",
+      "role": "prepress",
+      "actor": "mock-print",
+      "status": "approved"
+    },
+    {
+      "sku": "TEA-100",
+      "market": "DE",
+      "line": "DIGITAL-02",
+      "revision": 2,
+      "sha256": "20540f9a62bfe724602f0b916bc84c0a7706be98a634b0bb090753457c3501f4",
+      "role": "regulatory",
+      "actor": "mock-reg",
+      "status": "approved"
+    },
+    {
+      "sku": "TEA-100",
+      "market": "DE",
+      "line": "DIGITAL-02",
+      "revision": 2,
+      "sha256": "20540f9a62bfe724602f0b916bc84c0a7706be98a634b0bb090753457c3501f4",
+      "role": "prepress",
+      "actor": "mock-print",
+      "status": "approved"
+    }
+  ],
+  "print_plan": [
+    {
+      "sku": "TEA-100",
+      "market": "DE",
+      "line": "DIGITAL-02",
+      "revision": 2,
+      "job": "PRINT-301",
+      "artifact": "tea-r2.txt"
+    },
+    {
+      "sku": "TEA-100",
+      "market": "DE",
+      "line": "DIGITAL-02",
+      "revision": 1,
+      "job": "PRINT-302",
+      "artifact": "tea-r1.txt"
+    },
+    {
+      "sku": "TEA-100",
+      "market": "DE",
+      "line": "DIGITAL-02",
+      "revision": 2,
+      "job": "PRINT-303",
+      "artifact": "tea-edited.txt"
+    }
+  ]
+}
